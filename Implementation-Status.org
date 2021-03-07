@@ -1,0 +1,7 @@
+* OSD
+| *Item* | *HdOsd* | *HdTrueColorOsd* | *HdFbTrueColorOsd* |
+| DVB Subtitle 1280x720 | OK | OK | OK |
+| DVB Subtitle 1920x1080 | OK(1) | OK(1) | OK(1) |
+| skindesigner | n/a | n/a | OK |
+
+(1) VDR < 2.5.2 is buggy and requires a patch, see https://github.com/pbiering/vdr-plugin-reelbox/issues/11
