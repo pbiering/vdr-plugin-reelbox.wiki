@@ -4,4 +4,4 @@
 | DVB Subtitle 1920x1080 | OK(1) | OK(1) | OK(1) |
 | skindesigner | n/a | n/a | OK |
 
-(1) VDR < 2.5.2 is buggy and requires a patch, see https://github.com/pbiering/vdr-plugin-reelbox/issues/11
+(1) VDR < 2.5.2 is buggy and requires a patch, see https://github.com/pbiering/vdr-plugin-reelbox/issues/11 - since 3.3.1 a workaround is included
