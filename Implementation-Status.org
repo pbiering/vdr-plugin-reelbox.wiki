@@ -5,3 +5,5 @@
 | skindesigner | n/a | n/a | OK |
 
 (1) VDR < 2.5.2 is buggy and requires a patch, see https://github.com/pbiering/vdr-plugin-reelbox/issues/11 - since 3.3.1 a workaround is included
+
+Note: to avoid any artefacts on OSD borders avoid setting margins to 0% and size to 100%, use at least top/left margin 1% and horizontal/vertical size 98%!
